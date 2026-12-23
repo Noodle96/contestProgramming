@@ -6,6 +6,7 @@
 |---|---|
 | [A_Cut_Ribbon](A_Cut_Ribbon.cpp) | dp |
 | [A_IQTest](A_IQTest.cpp) | implementation, brute force |
+| [A_Where_do_I_Turn](A_Where_do_I_Turn.cpp) | geometry, cross product |
 | [A_bearAndPoker](A_bearAndPoker.cpp) | math, number theory |
 | [B1_Books_Exchange_easy_version](B1_Books_Exchange_easy_version.cpp) | dsu, graphs |
 | [B2_Books_Exchange_hard_version](B2_Books_Exchange_hard_version.cpp) | dsu, graphs |
@@ -57,13 +58,14 @@
 | combinatorics | [B_Pashmak_and_Flowers](B_Pashmak_and_Flowers.cpp), [B_Random_Teams](B_Random_Teams.cpp) |
 | connected components | [C_Rumor](C_Rumor.cpp) |
 | constructive algorithm | [B_Random_Teams](B_Random_Teams.cpp) |
+| cross product | [A_Where_do_I_Turn](A_Where_do_I_Turn.cpp) |
 | data structures | [B2_Social_Network_hard_version](B2_Social_Network_hard_version.cpp), [B_Box_Fitting](B_Box_Fitting.cpp), [B_Build_a_Contest](B_Build_a_Contest.cpp), [C_Registration_system](C_Registration_system.cpp), [F_Longest_Strike](F_Longest_Strike.cpp) |
 | deque | [B2_Social_Network_hard_version](B2_Social_Network_hard_version.cpp) |
 | dfs and similar | [B_Mahmoud_and_Ehab_and_the_bipartiteness](B_Mahmoud_and_Ehab_and_the_bipartiteness.cpp), [B_Plus_from_Picture](B_Plus_from_Picture.cpp), [B_Tournament](B_Tournament.cpp), [C_Rumor](C_Rumor.cpp), [F_Forever_Winter](F_Forever_Winter.cpp), [G_White_Black_Balanced_Subtrees](G_White_Black_Balanced_Subtrees.cpp) |
 | divide and conquer | [D_Masha_and_a_Beautiful_Tree](D_Masha_and_a_Beautiful_Tree.cpp) |
 | dp | [A_Cut_Ribbon](A_Cut_Ribbon.cpp), [G_White_Black_Balanced_Subtrees](G_White_Black_Balanced_Subtrees.cpp) |
 | dsu | [B1_Books_Exchange_easy_version](B1_Books_Exchange_easy_version.cpp), [B2_Books_Exchange_hard_version](B2_Books_Exchange_hard_version.cpp) |
-| geometry | [B_Cow_and_Friend](B_Cow_and_Friend.cpp) |
+| geometry | [A_Where_do_I_Turn](A_Where_do_I_Turn.cpp), [B_Cow_and_Friend](B_Cow_and_Friend.cpp) |
 | graphs | [B1_Books_Exchange_easy_version](B1_Books_Exchange_easy_version.cpp), [B2_Books_Exchange_hard_version](B2_Books_Exchange_hard_version.cpp), [B_Mahmoud_and_Ehab_and_the_bipartiteness](B_Mahmoud_and_Ehab_and_the_bipartiteness.cpp), [B_Tournament](B_Tournament.cpp), [C_Rumor](C_Rumor.cpp), [G_White_Black_Balanced_Subtrees](G_White_Black_Balanced_Subtrees.cpp) |
 | greedy | [B_Box_Fitting](B_Box_Fitting.cpp), [B_Coins](B_Coins.cpp), [B_Random_Teams](B_Random_Teams.cpp), [C_Equalize](C_Equalize.cpp), [F_Longest_Strike](F_Longest_Strike.cpp) |
 | implementation | [A_IQTest](A_IQTest.cpp), [B_Alice_and_Hairdresser](B_Alice_and_Hairdresser.cpp), [B_Pashmak_and_Flowers](B_Pashmak_and_Flowers.cpp), [E_polygon](E_polygon.cpp), [helpChefGerasim](helpChefGerasim.cpp), [littleElephant](littleElephant.cpp), [punctuaction](punctuaction.cpp), [sortArray](sortArray.cpp) |

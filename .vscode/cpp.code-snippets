@@ -36,6 +36,7 @@
             "#define mp make_pair",
             "",
             "const int INF = 1e9;",
+            "const double EPS = 1e-9;",
             "",
             "ll gcd(ll a, ll b) {",
             "    if (a % b == 0) return b;",
